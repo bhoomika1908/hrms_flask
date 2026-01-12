@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>Employee Count by Department</h1>
+
+<table>
+    <tr>
+        <th>Department</th>
+        <th>Total Employees</th>
+    </tr>
+
+    {% for dept, count in data %}
+    <tr>
+        <td>{{ dept }}</td>
+        <td>{{ count }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}

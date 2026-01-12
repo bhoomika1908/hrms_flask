@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Employee</title>
+</head>
+<body>
+    <h1>Edit Employee</h1>
+
+    <form method="POST">
+        <label>Name:</label><br>
+        <input type="text" name="name" value="{{ employee.name }}"><br><br>
+
+        <label>Department:</label><br>
+        <input type="text" name="department" value="{{ employee.department }}"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" value="{{ employee.email }}"><br><br>
+
+        <button type="submit">Update Employee</button>
+    </form>
+
+    <br>
+    <a href="/employees">Back to Employee List</a>
+</body>
+</html>
